@@ -20248,6 +20248,29 @@
         },
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1796890735276,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_error",
+          "typeahead": "_error",
+          "ghost": {
+            "ban": false,
+            "tweet": "2130831334922936557",
+            "in_reply_to": "2130831748460118111"
+          },
+          "more_replies": {
+            "ban": false,
+            "error": null,
+            "stage": null,
+            "tweet": "2130831748460118111",
+            "in_reply_to": "2130831334922936557"
+          }
+        },
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "insanejarona": [
@@ -40309,6 +40332,29 @@
       },
       {
         "timestamp": 1796843640677,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_error",
+          "typeahead": "_error",
+          "ghost": {
+            "ban": false,
+            "tweet": "2130709724593328432",
+            "in_reply_to": "2130711605671514243"
+          },
+          "more_replies": {
+            "ban": null,
+            "error": null,
+            "stage": null,
+            "tweet": null,
+            "in_reply_to": null
+          }
+        },
+        "error": null,
+        "source": "scheduled"
+      },
+      {
+        "timestamp": 1796890735276,
         "banned": false,
         "exists": true,
         "tests": {
@@ -60553,6 +60599,29 @@
         },
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1796890735276,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_error",
+          "typeahead": "_error",
+          "ghost": {
+            "ban": false,
+            "tweet": "2128555121692873152",
+            "in_reply_to": "2128602432158777514"
+          },
+          "more_replies": {
+            "ban": null,
+            "error": null,
+            "stage": null,
+            "tweet": null,
+            "in_reply_to": null
+          }
+        },
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "wollowg857": [
@@ -63390,7 +63459,7 @@
       }
     ]
   },
-  "lastUpdated": 1796843640677,
+  "lastUpdated": 1796890735276,
   "trackedAccounts": [
     "keepsayinitkris",
     "keptsayinitkris",
