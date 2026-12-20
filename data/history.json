@@ -20495,6 +20495,14 @@
         "tests": null,
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1797776998599,
+        "banned": null,
+        "exists": false,
+        "tests": null,
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "insanejarona": [
@@ -40836,6 +40844,29 @@
         "banned": null,
         "exists": false,
         "tests": null,
+        "error": null,
+        "source": "scheduled"
+      },
+      {
+        "timestamp": 1797776998599,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_implied_good",
+          "typeahead": true,
+          "ghost": {
+            "ban": false,
+            "tweet": "2134051282768035987",
+            "in_reply_to": "2134083138687234074"
+          },
+          "more_replies": {
+            "ban": null,
+            "error": null,
+            "stage": null,
+            "tweet": null,
+            "in_reply_to": null
+          }
+        },
         "error": null,
         "source": "scheduled"
       }
@@ -61309,6 +61340,14 @@
         "tests": null,
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1797776998599,
+        "banned": null,
+        "exists": false,
+        "tests": null,
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "wollowg857": [
@@ -64146,7 +64185,7 @@
       }
     ]
   },
-  "lastUpdated": 1797753879930,
+  "lastUpdated": 1797776998599,
   "trackedAccounts": [
     "keepsayinitkris",
     "keptsayinitkris",
