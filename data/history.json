@@ -20845,6 +20845,29 @@
         "tests": null,
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1798618592782,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_implied_good",
+          "typeahead": true,
+          "ghost": {
+            "ban": false,
+            "tweet": "2138126788194902170",
+            "in_reply_to": "2138140355878945220"
+          },
+          "more_replies": {
+            "ban": null,
+            "error": null,
+            "stage": null,
+            "tweet": null,
+            "in_reply_to": null
+          }
+        },
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "insanejarona": [
@@ -41548,6 +41571,14 @@
       },
       {
         "timestamp": 1798593977069,
+        "banned": null,
+        "exists": false,
+        "tests": null,
+        "error": null,
+        "source": "scheduled"
+      },
+      {
+        "timestamp": 1798618592782,
         "banned": null,
         "exists": false,
         "tests": null,
@@ -62344,6 +62375,29 @@
         "tests": null,
         "error": null,
         "source": "scheduled"
+      },
+      {
+        "timestamp": 1798618592782,
+        "banned": false,
+        "exists": true,
+        "tests": {
+          "search": "_implied_good",
+          "typeahead": true,
+          "ghost": {
+            "ban": false,
+            "tweet": "2115389986698592561",
+            "in_reply_to": "2115400513554653269"
+          },
+          "more_replies": {
+            "ban": false,
+            "error": null,
+            "stage": null,
+            "tweet": "2115400513554653269",
+            "in_reply_to": "2115389986698592561"
+          }
+        },
+        "error": null,
+        "source": "scheduled"
       }
     ],
     "wollowg857": [
@@ -65181,7 +65235,7 @@
       }
     ]
   },
-  "lastUpdated": 1798593977069,
+  "lastUpdated": 1798618592782,
   "trackedAccounts": [
     "keepsayinitkris",
     "keptsayinitkris",
